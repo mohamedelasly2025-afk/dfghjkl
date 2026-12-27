@@ -1,0 +1,588 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="MaterialMatch explores research-backed possibilities for agricultural waste materials.">
+
+  <title>MaterialMatch | Turn Waste Into Possibility</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="navbar">
+    <div class="container nav-content">
+
+      <a href="#" class="logo">
+        <span class="logo-icon">M</span>
+        <span>Material<span class="logo-highlight">Match</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#materials">Materials</a>
+        <a href="#analyze">Analysis</a>
+        <a href="#research">Research</a>
+      </nav>
+
+      <a href="#analyze" class="nav-button">Get Started <span>↗</span></a>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+      <div class="hero-glow"></div>
+
+      <div class="container hero-content">
+
+        <div class="hero-text">
+
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            SMART MATERIAL DISCOVERY PLATFORM
+          </div>
+
+          <h1>
+            Waste today.<br>
+            <span>Materials tomorrow.</span>
+          </h1>
+
+          <p class="hero-description">
+            Discover the potential hidden in agricultural waste.
+            Explore documented applications, analyze material
+            properties, and connect research with real-world possibilities.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#materials" class="primary-button">
+              Explore Materials <span>→</span>
+            </a>
+
+            <a href="#research" class="secondary-button">
+              Discover Our Research
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span>✳</span>
+            Research-informed. Experiment-driven.
+          </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+
+          <div class="visual-center">
+            <span class="center-symbol">M</span>
+            <span class="center-label">MATERIAL<br>MATCH</span>
+          </div>
+
+          <div class="floating-card card-one">
+            <span>🌾</span>
+            <div>
+              <strong>Rice Straw</strong>
+              <small>Agricultural residue</small>
+            </div>
+          </div>
+
+          <div class="floating-card card-two">
+            <span>🌽</span>
+            <div>
+              <strong>Corn Stalks</strong>
+              <small>Natural fibers</small>
+            </div>
+          </div>
+
+          <div class="floating-card card-three">
+            <span>♻️</span>
+            <div>
+              <strong>New Possibilities</strong>
+              <small>Research & discovery</small>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- INTRO STATS -->
+
+    <section class="quick-info">
+      <div class="container info-grid">
+
+        <div class="info-item">
+          <strong>06</strong>
+          <span>Supported Materials</span>
+        </div>
+
+        <div class="info-item">
+          <strong>01</strong>
+          <span>Research Platform</span>
+        </div>
+
+        <div class="info-item">
+          <strong>100%</strong>
+          <span>Research Transparency Goal</span>
+        </div>
+
+        <div class="info-item">
+          <strong>∞</strong>
+          <span>Potential Discoveries</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- MATERIAL SELECTION -->
+
+    <section class="section materials-section" id="materials">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <div class="section-label">01 / MATERIAL LIBRARY</div>
+            <h2>Explore the materials.</h2>
+            <p>
+              Six different residues. Multiple research directions.
+              One place to explore their potential.
+            </p>
+          </div>
+
+          <span class="section-count">06 MATERIALS</span>
+
+        </div>
+
+
+        <div class="materials-grid">
+
+          <article class="material-card">
+            <div class="material-visual rice-visual">
+              <span>🌾</span>
+              <small>AGRICULTURAL RESIDUE</small>
+            </div>
+            <div class="material-content">
+              <span class="material-number">01 / FIBROUS</span>
+              <h3>Rice Straw</h3>
+              <p>
+                Stalks left after the rice harvest.
+                Studied in insulation and as a concrete fiber.
+              </p>
+              <button class="select-material" data-material="rice">
+                Select Material <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+
+          <article class="material-card">
+            <div class="material-visual wood-visual">
+              <span>🪵</span>
+              <small>WOOD RESIDUE</small>
+            </div>
+            <div class="material-content">
+              <span class="material-number">02 / PARTICLES</span>
+              <h3>Wood Sawdust</h3>
+              <p>
+                Fine particles from cutting wood.
+                Studied in particleboard production.
+              </p>
+              <button class="select-material" data-material="wood">
+                Select Material <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+
+          <article class="material-card">
+            <div class="material-visual bagasse-visual">
+              <span>🎋</span>
+              <small>FIBROUS RESIDUE</small>
+            </div>
+            <div class="material-content">
+              <span class="material-number">03 / FIBROUS</span>
+              <h3>Sugarcane Bagasse</h3>
+              <p>
+                Fibers left after crushing sugarcane.
+                Studied in composite board production.
+              </p>
+              <button class="select-material" data-material="bagasse">
+                Select Material <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+
+          <article class="material-card">
+            <div class="material-visual wheat-visual">
+              <span>🌾</span>
+              <small>AGRICULTURAL RESIDUE</small>
+            </div>
+            <div class="material-content">
+              <span class="material-number">04 / FIBROUS</span>
+              <h3>Wheat Straw</h3>
+              <p>
+                Dry stalks left after wheat harvesting.
+                Studied in bio-based panels.
+              </p>
+              <button class="select-material" data-material="wheat">
+                Select Material <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+
+          <article class="material-card">
+            <div class="material-visual peanut-visual">
+              <span>🥜</span>
+              <small>AGRICULTURAL RESIDUE</small>
+            </div>
+            <div class="material-content">
+              <span class="material-number">05 / SHELLS</span>
+              <h3>Peanut Shells</h3>
+              <p>
+                Hard shells left after shelling.
+                Studied in boards mixed with wood particles.
+              </p>
+              <button class="select-material" data-material="peanut">
+                Select Material <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+
+          <article class="material-card">
+            <div class="material-visual corn-visual">
+              <span>🌽</span>
+              <small>AGRICULTURAL RESIDUE</small>
+            </div>
+            <div class="material-content">
+              <span class="material-number">06 / FIBROUS</span>
+              <h3>Corn Stalks</h3>
+              <p>
+                Stalks left after the corn harvest.
+                Studied in particleboard formulations.
+              </p>
+              <button class="select-material" data-material="corn">
+                Select Material <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ANALYSIS SECTION -->
+
+    <section class="section analysis-section" id="analyze">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <div class="section-label">02 / MATERIAL ANALYSIS</div>
+            <h2>Understand your sample.</h2>
+            <p>
+              Enter the available properties of your material
+              to explore its documented research applications.
+            </p>
+          </div>
+
+          <div class="analysis-tag">
+            <span class="status-dot"></span>
+            SAMPLE ANALYZER
+          </div>
+
+        </div>
+
+
+        <div class="analysis-layout">
+
+          <!-- INPUT PANEL -->
+
+          <section class="analysis-panel input-panel">
+
+            <div class="panel-heading">
+              <div class="panel-icon">⌘</div>
+              <div>
+                <h3>Sample details</h3>
+                <p>Enter your material measurements.</p>
+              </div>
+            </div>
+
+
+            <form id="sample-form">
+
+              <div class="form-group">
+
+                <label for="material">Waste material <span>*</span></label>
+
+                <select id="material" name="material" required>
+                  <option value="">Select a material</option>
+                  <option value="rice">Rice Straw</option>
+                  <option value="wood">Wood Sawdust</option>
+                  <option value="bagasse">Sugarcane Bagasse</option>
+                  <option value="wheat">Wheat Straw</option>
+                  <option value="peanut">Peanut Shells</option>
+                  <option value="corn">Corn Stalks</option>
+                </select>
+
+              </div>
+
+
+              <div class="form-group">
+
+                <label for="quantity">As-received mass <span>*</span></label>
+
+                <div class="input-wrapper">
+                  <input id="quantity" name="quantity" type="number"
+                    min="0" step="any" placeholder="e.g. 100" required>
+                  <span>kg</span>
+                </div>
+
+                <small>Total available mass before drying.</small>
+
+              </div>
+
+
+              <div class="form-group">
+
+                <label for="moisture">Moisture content</label>
+
+                <div class="input-wrapper">
+                  <input id="moisture" name="moisture" type="number"
+                    min="0" max="100" step="any" placeholder="e.g. 15">
+                  <span>%</span>
+                </div>
+
+                <small>Wet-basis moisture percentage. Optional.</small>
+
+              </div>
+
+
+              <div class="form-group">
+
+                <label for="density">Loose bulk density</label>
+
+                <div class="input-wrapper">
+                  <input id="density" name="density" type="number"
+                    min="0" step="any" placeholder="Enter density">
+                  <span>kg/m³</span>
+                </div>
+
+                <small>Measure using a known container volume.</small>
+
+              </div>
+
+
+              <div class="form-group">
+
+                <label for="size">Typical fiber or particle size</label>
+
+                <div class="input-wrapper">
+                  <input id="size" name="size" type="number"
+                    min="0" step="any" placeholder="Enter size">
+                  <span>mm</span>
+                </div>
+
+                <small>Enter a representative measured size.</small>
+
+              </div>
+
+
+              <div class="form-note">
+                <span>ⓘ</span>
+                Optional measurements can be left blank.
+              </div>
+
+
+              <button type="submit" class="analyze-button">
+                Explore Potential Uses <span>→</span>
+              </button>
+
+            </form>
+
+          </section>
+
+
+          <!-- REPORT PANEL -->
+
+          <section class="analysis-panel report-panel">
+
+            <div class="panel-heading report-heading">
+              <div class="panel-icon report-icon">◈</div>
+              <div>
+                <h3>Research report</h3>
+                <p>Research-backed application candidates.</p>
+              </div>
+            </div>
+
+
+            <div class="report-placeholder" id="placeholder">
+
+              <div class="placeholder-icon">⌕</div>
+
+              <h3>Your report starts here.</h3>
+
+              <p>
+                Select one of the six materials, enter its available
+                measurements, and explore its documented applications.
+              </p>
+
+              <div class="placeholder-tip">
+                <span>✳</span>
+                No suitability score is assigned without validated data.
+              </div>
+
+            </div>
+
+
+            <div id="status" role="status" aria-live="polite">
+            </div>
+
+            <div id="result"></div>
+
+          </section>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESEARCH SECTION -->
+
+    <section class="section research-section" id="research">
+
+      <div class="container">
+
+        <div class="research-banner">
+
+          <div class="research-copy">
+
+            <div class="section-label light-label">
+              03 / RESEARCH & EXPERIMENTS
+            </div>
+
+            <h2>Science before assumptions.</h2>
+
+            <p>
+              Every material has different properties.
+              Every application requires evidence.
+              We connect documented research with measurable experiments.
+            </p>
+
+            <a href="#analyze" class="research-button">
+              Start Exploring <span>→</span>
+            </a>
+
+          </div>
+
+          <div class="research-symbol">
+            <div class="symbol-ring ring-a"></div>
+            <div class="symbol-ring ring-b"></div>
+            <div class="symbol-center">M</div>
+            <span class="symbol-leaf">✳</span>
+          </div>
+
+        </div>
+
+
+        <div class="research-principles">
+
+          <article>
+            <span class="principle-number">01</span>
+            <h3>Evidence-based</h3>
+            <p>
+              Applications are linked to research sources.
+              Findings are specific to the studied formulations.
+            </p>
+          </article>
+
+          <article>
+            <span class="principle-number">02</span>
+            <h3>Transparent measurements</h3>
+            <p>
+              Known measurements and missing information
+              are clearly identified.
+            </p>
+          </article>
+
+          <article>
+            <span class="principle-number">03</span>
+            <h3>Real experiments</h3>
+            <p>
+              Experimental results should be recorded and
+              compared with documented expectations.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="research-disclaimer">
+          <strong>Scientific note</strong>
+          <p>
+            Research applications do not guarantee that a new sample
+            will perform in the same way. This prototype does not
+            predict finished-product performance or establish
+            structural or building safety. Further testing is required.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <a href="#" class="logo footer-logo">
+        <span class="logo-icon">M</span>
+        <span>Material<span class="logo-highlight">Match</span></span>
+      </a>
+
+      <p>Turning waste into research-backed possibilities.</p>
+
+      <span class="footer-copy">
+        © 2026 MaterialMatch · Research Prototype
+      </span>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
